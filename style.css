@@ -17,11 +17,11 @@ a{color:inherit}
 .lead-card-link:focus-visible,.archive-card-link:focus-visible{outline:2px solid #111;outline-offset:6px}
 .lead-copy{align-self:center}
 .card-category{font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#777}
-.lead-copy h1{font-size:clamp(34px,5vw,62px);line-height:1.02;letter-spacing:-.035em;margin:18px 0}
+.lead-copy h1{font-size:24px;line-height:1.12;letter-spacing:normal;margin:18px 0}
 .lead-copy p{font-size:19px;line-height:1.5;color:#555}
 .archive{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding-top:30px}
 .archive-card{border-top:1px solid #bbb;padding-top:14px}
-.archive-card h2{font-size:24px;line-height:1.12}
+.archive-card h2{font-size:24px;line-height:1.12;letter-spacing:normal}
 .archive-card p{font-size:15px;line-height:1.5;color:#555}
 .article-wrap{max-width:760px;margin:0 auto 90px;padding:48px 24px 0}
 .article-meta{display:flex;gap:18px;align-items:center;color:#777;flex-wrap:wrap;font:11px Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase}
