@@ -1,17 +1,16 @@
 {
-  "checked_at_utc": "2026-12-21T12:50:38.972824+00:00",
+  "checked_at_utc": "2026-12-21T12:54:02.091770+00:00",
   "source_count": 80,
-  "rss_candidate_count": 24,
-  "check_count": 104,
+  "rss_candidate_count": 20,
+  "check_count": 100,
   "workers": 12,
   "timeout_seconds": 10,
   "summary": {
-    "OK": 82,
-    "BLOCKED": 16,
-    "NOT_FOUND": 1,
+    "OK": 81,
+    "BLOCKED": 13,
+    "TIMEOUT": 3,
     "RATE_LIMITED": 1,
-    "TLS_ERROR": 3,
-    "NETWORK_ERROR": 1
+    "TLS_ERROR": 2
   },
   "checks": [
     {
@@ -168,18 +167,6 @@
       "detail": "HTTP Error 403: Forbidden"
     },
     {
-      "id": "aesthetica",
-      "name": "Aesthetica",
-      "kind": "site",
-      "url": "https://aestheticamagazine.com/",
-      "status": "BLOCKED",
-      "http_status": 403,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "HTTP Error 403: Forbidden"
-    },
-    {
       "id": "it-s-nice-that",
       "name": "It's Nice That",
       "kind": "site",
@@ -313,13 +300,12 @@
       "name": "It's Psychedelic Baby!",
       "kind": "site",
       "url": "https://www.psychedelicbabymag.com/",
-      "status": "OK",
-      "http_status": 200,
+      "status": "TIMEOUT",
+      "http_status": null,
       "items": 0,
       "latest_title": "",
       "latest_updated": "",
-      "detail": "",
-      "final_url": "https://www.psychedelicbabymag.com/"
+      "detail": "URLError: <urlopen error timed out>"
     },
     {
       "id": "sight-and-sound",
@@ -514,32 +500,6 @@
       "final_url": "https://www.eyemagazine.com/"
     },
     {
-      "id": "the-brand-identity",
-      "name": "The Brand Identity",
-      "kind": "site",
-      "url": "https://the-brandidentity.com/",
-      "status": "OK",
-      "http_status": 200,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "",
-      "final_url": "https://the-brandidentity.com/"
-    },
-    {
-      "id": "aiga-eye-on-design",
-      "name": "AIGA Eye on Design",
-      "kind": "site",
-      "url": "https://eyeondesign.aiga.org/",
-      "status": "OK",
-      "http_status": 200,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "",
-      "final_url": "https://eyeondesign.aiga.org/"
-    },
-    {
       "id": "designboom",
       "name": "Designboom",
       "kind": "site",
@@ -576,18 +536,6 @@
       "latest_title": "",
       "latest_updated": "",
       "detail": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "dezeen",
-      "name": "Dezeen",
-      "kind": "rss",
-      "url": "https://www.dezeen.com/art/feed/",
-      "status": "NOT_FOUND",
-      "http_status": 404,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "HTTP Error 404: Not Found"
     },
     {
       "id": "wallpaper",
@@ -707,18 +655,6 @@
       "final_url": "http://feeds.feedburner.com/Archdaily"
     },
     {
-      "id": "the-plan",
-      "name": "The Plan",
-      "kind": "site",
-      "url": "https://www.theplan.it/",
-      "status": "BLOCKED",
-      "http_status": 403,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "HTTP Error 403: Forbidden"
-    },
-    {
       "id": "failed-architecture",
       "name": "Failed Architecture",
       "kind": "site",
@@ -730,32 +666,6 @@
       "latest_updated": "",
       "detail": "",
       "final_url": "https://failedarchitecture.com/"
-    },
-    {
-      "id": "landscape-architecture-magazine",
-      "name": "Landscape Architecture Magazine",
-      "kind": "site",
-      "url": "https://landscapearchitecturemagazine.org/",
-      "status": "OK",
-      "http_status": 200,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "",
-      "final_url": "https://landscapearchitecturemagazine.org/"
-    },
-    {
-      "id": "world-architecture-community",
-      "name": "World Architecture Community",
-      "kind": "site",
-      "url": "https://worldarchitecture.org/",
-      "status": "OK",
-      "http_status": 200,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "",
-      "final_url": "https://worldarchitecture.org/"
     },
     {
       "id": "the-funambulist",
@@ -832,19 +742,6 @@
       "detail": "HTTP Error 403: Forbidden"
     },
     {
-      "id": "world-photography-organisation",
-      "name": "World Photography Organisation",
-      "kind": "site",
-      "url": "https://www.worldphoto.org/",
-      "status": "OK",
-      "http_status": 200,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "",
-      "final_url": "https://www.worldphoto.org/"
-    },
-    {
       "id": "petapixel",
       "name": "PetaPixel",
       "kind": "site",
@@ -868,19 +765,6 @@
       "latest_updated": "Mon, 21 Dec 2026 12:07:50 +0000",
       "detail": "",
       "final_url": "https://petapixel.com/feed/"
-    },
-    {
-      "id": "the-photographers-gallery",
-      "name": "The Photographers' Gallery",
-      "kind": "site",
-      "url": "https://thephotographersgallery.org.uk/",
-      "status": "OK",
-      "http_status": 200,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "",
-      "final_url": "https://thephotographersgallery.org.uk/"
     },
     {
       "id": "dazed",
@@ -935,45 +819,6 @@
       "final_url": "https://hypebeast.com/feed"
     },
     {
-      "id": "highsnobiety",
-      "name": "Highsnobiety",
-      "kind": "site",
-      "url": "https://www.highsnobiety.com/",
-      "status": "OK",
-      "http_status": 200,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "",
-      "final_url": "https://www.highsnobiety.com/"
-    },
-    {
-      "id": "the-face",
-      "name": "The Face",
-      "kind": "site",
-      "url": "https://theface.com/",
-      "status": "OK",
-      "http_status": 200,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "",
-      "final_url": "https://theface.com/"
-    },
-    {
-      "id": "i-d",
-      "name": "i-D",
-      "kind": "site",
-      "url": "https://i-d.co/",
-      "status": "OK",
-      "http_status": 200,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "",
-      "final_url": "https://i-d.co/"
-    },
-    {
       "id": "document-journal",
       "name": "Document Journal",
       "kind": "site",
@@ -997,19 +842,6 @@
       "latest_updated": "",
       "detail": "",
       "final_url": "https://www.showstudio.com/"
-    },
-    {
-      "id": "sneaker-freaker",
-      "name": "Sneaker Freaker",
-      "kind": "site",
-      "url": "https://www.sneakerfreaker.com/",
-      "status": "OK",
-      "http_status": 200,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "",
-      "final_url": "https://www.sneakerfreaker.com/"
     },
     {
       "id": "another-magazine",
@@ -1049,19 +881,6 @@
       "latest_updated": "2026-12-18T10:00:00-05:00",
       "detail": "",
       "final_url": "https://feeds.feedburner.com/core77/blog"
-    },
-    {
-      "id": "the-verge",
-      "name": "The Verge",
-      "kind": "site",
-      "url": "https://www.theverge.com/",
-      "status": "OK",
-      "http_status": 200,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "",
-      "final_url": "https://www.theverge.com/"
     },
     {
       "id": "ieee-spectrum",
@@ -1129,48 +948,10 @@
       "final_url": "https://solar.lowtechmagazine.com/posts/index.xml"
     },
     {
-      "id": "make",
-      "name": "Make:",
-      "kind": "site",
-      "url": "https://makezine.com/",
-      "status": "OK",
-      "http_status": 200,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "",
-      "final_url": "https://makezine.com/"
-    },
-    {
-      "id": "make",
-      "name": "Make:",
-      "kind": "rss",
-      "url": "https://makezine.com/feed/",
-      "status": "OK",
-      "http_status": 200,
-      "items": 10,
-      "latest_title": "Creality Falcon T1 Laser – Multitools Aren’t Just for 3D Printers",
-      "latest_updated": "Fri, 18 Dec 2026 23:30:00 +0000",
-      "detail": "",
-      "final_url": "https://makezine.com/feed/"
-    },
-    {
       "id": "create-digital-music",
       "name": "Create Digital Music",
       "kind": "site",
       "url": "https://cdm.link/",
-      "status": "TLS_ERROR",
-      "http_status": null,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1129)>"
-    },
-    {
-      "id": "create-digital-music",
-      "name": "Create Digital Music",
-      "kind": "rss",
-      "url": "https://cdm.link/feed/",
       "status": "TLS_ERROR",
       "http_status": null,
       "items": 0,
@@ -1243,56 +1024,6 @@
       "detail": "HTTP Error 403: Forbidden"
     },
     {
-      "id": "street-art-news",
-      "name": "Street Art News",
-      "kind": "rss",
-      "url": "https://streetartnews.net/feed",
-      "status": "BLOCKED",
-      "http_status": 403,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "widewalls",
-      "name": "Widewalls",
-      "kind": "site",
-      "url": "https://www.widewalls.ch/",
-      "status": "NETWORK_ERROR",
-      "http_status": null,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
-    },
-    {
-      "id": "graffiti-art-magazine",
-      "name": "Graffiti Art Magazine",
-      "kind": "site",
-      "url": "https://www.graffitiartmagazine.com/",
-      "status": "OK",
-      "http_status": 200,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "",
-      "final_url": "https://www.graffitiartmagazine.com/"
-    },
-    {
-      "id": "skateism",
-      "name": "Skateism",
-      "kind": "site",
-      "url": "https://www.skateism.com/",
-      "status": "OK",
-      "http_status": 200,
-      "items": 0,
-      "latest_title": "",
-      "latest_updated": "",
-      "detail": "",
-      "final_url": "https://www.skateism.com/"
-    },
-    {
       "id": "rest-of-world",
       "name": "Rest of World",
       "kind": "site",
@@ -1343,6 +1074,225 @@
       "latest_updated": "",
       "detail": "",
       "final_url": "https://www.artasiapacific.com/"
+    },
+    {
+      "id": "artnexus",
+      "name": "artnexus",
+      "kind": "site",
+      "url": "https://artnexus.com/en",
+      "status": "OK",
+      "http_status": 200,
+      "items": 0,
+      "latest_title": "",
+      "latest_updated": "",
+      "detail": "",
+      "final_url": "https://artnexus.com/en"
+    },
+    {
+      "id": "arte-al-dia",
+      "name": "Arte al Día",
+      "kind": "site",
+      "url": "https://www.artealdia.com/",
+      "status": "OK",
+      "http_status": 200,
+      "items": 0,
+      "latest_title": "",
+      "latest_updated": "",
+      "detail": "",
+      "final_url": "https://www.artealdia.com/"
+    },
+    {
+      "id": "sounds-and-colours",
+      "name": "Sounds and Colours",
+      "kind": "site",
+      "url": "https://soundsandcolours.com/",
+      "status": "OK",
+      "http_status": 200,
+      "items": 0,
+      "latest_title": "",
+      "latest_updated": "",
+      "detail": "",
+      "final_url": "https://soundsandcolours.com/"
+    },
+    {
+      "id": "zupi",
+      "name": "Zupi",
+      "kind": "site",
+      "url": "https://zupi.co/",
+      "status": "OK",
+      "http_status": 200,
+      "items": 0,
+      "latest_title": "",
+      "latest_updated": "",
+      "detail": "",
+      "final_url": "https://zupi.space/zupi"
+    },
+    {
+      "id": "abcdesign",
+      "name": "abcDesign",
+      "kind": "site",
+      "url": "https://www.abcdesign.com.br/",
+      "status": "OK",
+      "http_status": 200,
+      "items": 0,
+      "latest_title": "",
+      "latest_updated": "",
+      "detail": "",
+      "final_url": "https://www.abcdesign.com.br/"
+    },
+    {
+      "id": "materia",
+      "name": "Materia",
+      "kind": "site",
+      "url": "https://materia.press/",
+      "status": "OK",
+      "http_status": 200,
+      "items": 0,
+      "latest_title": "",
+      "latest_updated": "",
+      "detail": "",
+      "final_url": "https://materia.press/"
+    },
+    {
+      "id": "art-in-culture",
+      "name": "Art in Culture",
+      "kind": "site",
+      "url": "https://artinculture.kr/",
+      "status": "OK",
+      "http_status": 200,
+      "items": 0,
+      "latest_title": "",
+      "latest_updated": "",
+      "detail": "",
+      "final_url": "https://artinculture.kr/"
+    },
+    {
+      "id": "debaser",
+      "name": "Debaser Magazine",
+      "kind": "site",
+      "url": "https://debasermagazine.com/",
+      "status": "OK",
+      "http_status": 200,
+      "items": 0,
+      "latest_title": "",
+      "latest_updated": "",
+      "detail": "",
+      "final_url": "https://debasermagazine.com/"
+    },
+    {
+      "id": "sketchure",
+      "name": "Sketchure",
+      "kind": "site",
+      "url": "https://sketchure.net/",
+      "status": "OK",
+      "http_status": 200,
+      "items": 0,
+      "latest_title": "",
+      "latest_updated": "",
+      "detail": "",
+      "final_url": "https://sketchure.net/"
+    },
+    {
+      "id": "udcy",
+      "name": "UDCY",
+      "kind": "site",
+      "url": "https://udcy.me/en",
+      "status": "OK",
+      "http_status": 200,
+      "items": 0,
+      "latest_title": "",
+      "latest_updated": "",
+      "detail": "",
+      "final_url": "https://udcy.me/en"
+    },
+    {
+      "id": "visla",
+      "name": "VISLA Magazine",
+      "kind": "site",
+      "url": "https://visla.kr/",
+      "status": "OK",
+      "http_status": 200,
+      "items": 0,
+      "latest_title": "",
+      "latest_updated": "",
+      "detail": "",
+      "final_url": "https://visla.kr/"
+    },
+    {
+      "id": "ment-magazine",
+      "name": "MENT Magazine",
+      "kind": "site",
+      "url": "https://www.mentmagazine.com/",
+      "status": "OK",
+      "http_status": 200,
+      "items": 0,
+      "latest_title": "",
+      "latest_updated": "",
+      "detail": "",
+      "final_url": "https://www.mentmagazine.com/"
+    },
+    {
+      "id": "leap",
+      "name": "LEAP",
+      "kind": "site",
+      "url": "https://www.leapleapleap.com/",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "items": 0,
+      "latest_title": "",
+      "latest_updated": "",
+      "detail": "URLError: <urlopen error timed out>"
+    },
+    {
+      "id": "randian",
+      "name": "Randian",
+      "kind": "site",
+      "url": "https://www.randian-online.com/",
+      "status": "OK",
+      "http_status": 200,
+      "items": 0,
+      "latest_title": "",
+      "latest_updated": "",
+      "detail": "",
+      "final_url": "https://www.randian-online.com/"
+    },
+    {
+      "id": "sixth-tone",
+      "name": "Sixth Tone",
+      "kind": "site",
+      "url": "https://www.sixthtone.com/",
+      "status": "OK",
+      "http_status": 200,
+      "items": 0,
+      "latest_title": "",
+      "latest_updated": "",
+      "detail": "",
+      "final_url": "https://www.sixthtone.com/"
+    },
+    {
+      "id": "revista-anfibia",
+      "name": "Revista Anfibia",
+      "kind": "site",
+      "url": "https://www.revistaanfibia.com/",
+      "status": "TIMEOUT",
+      "http_status": null,
+      "items": 0,
+      "latest_title": "",
+      "latest_updated": "",
+      "detail": "timeout: The read operation timed out"
+    },
+    {
+      "id": "el-malpensante",
+      "name": "El Malpensante",
+      "kind": "site",
+      "url": "https://elmalpensante.com/",
+      "status": "OK",
+      "http_status": 200,
+      "items": 0,
+      "latest_title": "",
+      "latest_updated": "",
+      "detail": "",
+      "final_url": "https://elmalpensante.com/"
     }
   ]
 }

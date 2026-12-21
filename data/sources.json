@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "description": "SPISOQ editorial source registry; RSS URLs are candidates and must pass live validation.",
+  "description": "Curated SPISOQ editorial source registry: 80 selected publications and platforms across global culture, with dedicated Latin American, South Korean and Chinese coverage. RSS URLs are candidates and must pass live validation.",
   "sources": [
     {
       "id": "artreview",
@@ -109,20 +109,6 @@
         "art"
       ],
       "region": "Global",
-      "language": "en",
-      "priority": "B",
-      "monitoring": "site_review",
-      "active": true
-    },
-    {
-      "id": "aesthetica",
-      "name": "Aesthetica",
-      "url": "https://aestheticamagazine.com/",
-      "rss": null,
-      "categories": [
-        "art"
-      ],
-      "region": "UK",
       "language": "en",
       "priority": "B",
       "monitoring": "site_review",
@@ -437,34 +423,6 @@
       "active": true
     },
     {
-      "id": "the-brand-identity",
-      "name": "The Brand Identity",
-      "url": "https://the-brandidentity.com/",
-      "rss": null,
-      "categories": [
-        "design"
-      ],
-      "region": "Global",
-      "language": "en",
-      "priority": "B",
-      "monitoring": "site_review",
-      "active": true
-    },
-    {
-      "id": "aiga-eye-on-design",
-      "name": "AIGA Eye on Design",
-      "url": "https://eyeondesign.aiga.org/",
-      "rss": null,
-      "categories": [
-        "design"
-      ],
-      "region": "North America",
-      "language": "en",
-      "priority": "B",
-      "monitoring": "site_review",
-      "active": true
-    },
-    {
       "id": "designboom",
       "name": "Designboom",
       "url": "https://www.designboom.com/",
@@ -482,14 +440,14 @@
       "id": "dezeen",
       "name": "Dezeen",
       "url": "https://www.dezeen.com/",
-      "rss": "https://www.dezeen.com/art/feed/",
+      "rss": null,
       "categories": [
         "design"
       ],
       "region": "UK",
       "language": "en",
       "priority": "A",
-      "monitoring": "rss",
+      "monitoring": "site_review",
       "active": true
     },
     {
@@ -577,20 +535,6 @@
       "active": true
     },
     {
-      "id": "the-plan",
-      "name": "The Plan",
-      "url": "https://www.theplan.it/",
-      "rss": null,
-      "categories": [
-        "architecture"
-      ],
-      "region": "Italy",
-      "language": "en",
-      "priority": "B",
-      "monitoring": "site_review",
-      "active": true
-    },
-    {
       "id": "failed-architecture",
       "name": "Failed Architecture",
       "url": "https://failedarchitecture.com/",
@@ -601,34 +545,6 @@
       "region": "Global",
       "language": "en",
       "priority": "A",
-      "monitoring": "site_review",
-      "active": true
-    },
-    {
-      "id": "landscape-architecture-magazine",
-      "name": "Landscape Architecture Magazine",
-      "url": "https://landscapearchitecturemagazine.org/",
-      "rss": null,
-      "categories": [
-        "architecture"
-      ],
-      "region": "North America",
-      "language": "en",
-      "priority": "B",
-      "monitoring": "site_review",
-      "active": true
-    },
-    {
-      "id": "world-architecture-community",
-      "name": "World Architecture Community",
-      "url": "https://worldarchitecture.org/",
-      "rss": null,
-      "categories": [
-        "architecture"
-      ],
-      "region": "Global",
-      "language": "en",
-      "priority": "B",
       "monitoring": "site_review",
       "active": true
     },
@@ -717,20 +633,6 @@
       "active": true
     },
     {
-      "id": "world-photography-organisation",
-      "name": "World Photography Organisation",
-      "url": "https://www.worldphoto.org/",
-      "rss": null,
-      "categories": [
-        "photography"
-      ],
-      "region": "Global",
-      "language": "en",
-      "priority": "B",
-      "monitoring": "site_review",
-      "active": true
-    },
-    {
       "id": "petapixel",
       "name": "PetaPixel",
       "url": "https://petapixel.com/",
@@ -742,20 +644,6 @@
       "language": "en",
       "priority": "B",
       "monitoring": "rss",
-      "active": true
-    },
-    {
-      "id": "the-photographers-gallery",
-      "name": "The Photographers' Gallery",
-      "url": "https://thephotographersgallery.org.uk/",
-      "rss": null,
-      "categories": [
-        "photography"
-      ],
-      "region": "UK",
-      "language": "en",
-      "priority": "B",
-      "monitoring": "site_review",
       "active": true
     },
     {
@@ -801,48 +689,6 @@
       "active": true
     },
     {
-      "id": "highsnobiety",
-      "name": "Highsnobiety",
-      "url": "https://www.highsnobiety.com/",
-      "rss": null,
-      "categories": [
-        "fashion"
-      ],
-      "region": "Germany",
-      "language": "en",
-      "priority": "B",
-      "monitoring": "site_review",
-      "active": true
-    },
-    {
-      "id": "the-face",
-      "name": "The Face",
-      "url": "https://theface.com/",
-      "rss": null,
-      "categories": [
-        "fashion"
-      ],
-      "region": "UK",
-      "language": "en",
-      "priority": "A",
-      "monitoring": "site_review",
-      "active": true
-    },
-    {
-      "id": "i-d",
-      "name": "i-D",
-      "url": "https://i-d.co/",
-      "rss": null,
-      "categories": [
-        "fashion"
-      ],
-      "region": "UK",
-      "language": "en",
-      "priority": "B",
-      "monitoring": "site_review",
-      "active": true
-    },
-    {
       "id": "document-journal",
       "name": "Document Journal",
       "url": "https://www.documentjournal.com/",
@@ -865,20 +711,6 @@
         "fashion"
       ],
       "region": "UK",
-      "language": "en",
-      "priority": "B",
-      "monitoring": "site_review",
-      "active": true
-    },
-    {
-      "id": "sneaker-freaker",
-      "name": "Sneaker Freaker",
-      "url": "https://www.sneakerfreaker.com/",
-      "rss": null,
-      "categories": [
-        "fashion"
-      ],
-      "region": "Australia",
       "language": "en",
       "priority": "B",
       "monitoring": "site_review",
@@ -910,20 +742,6 @@
       "language": "en",
       "priority": "A",
       "monitoring": "rss",
-      "active": true
-    },
-    {
-      "id": "the-verge",
-      "name": "The Verge",
-      "url": "https://www.theverge.com/",
-      "rss": null,
-      "categories": [
-        "technology"
-      ],
-      "region": "North America",
-      "language": "en",
-      "priority": "B",
-      "monitoring": "site_review",
       "active": true
     },
     {
@@ -969,31 +787,17 @@
       "active": true
     },
     {
-      "id": "make",
-      "name": "Make:",
-      "url": "https://makezine.com/",
-      "rss": "https://makezine.com/feed/",
-      "categories": [
-        "technology"
-      ],
-      "region": "North America",
-      "language": "en",
-      "priority": "B",
-      "monitoring": "rss",
-      "active": true
-    },
-    {
       "id": "create-digital-music",
       "name": "Create Digital Music",
       "url": "https://cdm.link/",
-      "rss": "https://cdm.link/feed/",
+      "rss": null,
       "categories": [
         "technology"
       ],
       "region": "North America",
       "language": "en",
       "priority": "A",
-      "monitoring": "rss",
+      "monitoring": "site_review",
       "active": true
     },
     {
@@ -1028,51 +832,9 @@
       "id": "street-art-news",
       "name": "Street Art News",
       "url": "https://streetartnews.net/",
-      "rss": "https://streetartnews.net/feed",
-      "categories": [
-        "street_art"
-      ],
-      "region": "Global",
-      "language": "en",
-      "priority": "B",
-      "monitoring": "rss",
-      "active": true
-    },
-    {
-      "id": "widewalls",
-      "name": "Widewalls",
-      "url": "https://www.widewalls.ch/",
       "rss": null,
       "categories": [
         "street_art"
-      ],
-      "region": "Global",
-      "language": "en",
-      "priority": "B",
-      "monitoring": "site_review",
-      "active": true
-    },
-    {
-      "id": "graffiti-art-magazine",
-      "name": "Graffiti Art Magazine",
-      "url": "https://www.graffitiartmagazine.com/",
-      "rss": null,
-      "categories": [
-        "street_art"
-      ],
-      "region": "Europe",
-      "language": "en",
-      "priority": "B",
-      "monitoring": "site_review",
-      "active": true
-    },
-    {
-      "id": "skateism",
-      "name": "Skateism",
-      "url": "https://www.skateism.com/",
-      "rss": null,
-      "categories": [
-        "street_culture"
       ],
       "region": "Global",
       "language": "en",
@@ -1118,6 +880,287 @@
       ],
       "region": "Asia-Pacific",
       "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "artnexus",
+      "name": "artnexus",
+      "url": "https://artnexus.com/en",
+      "rss": null,
+      "categories": [
+        "art",
+        "culture"
+      ],
+      "region": "Latin America",
+      "language": "en,es",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "arte-al-dia",
+      "name": "Arte al Día",
+      "url": "https://www.artealdia.com/",
+      "rss": null,
+      "categories": [
+        "art",
+        "culture"
+      ],
+      "region": "Latin America",
+      "language": "es,en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "sounds-and-colours",
+      "name": "Sounds and Colours",
+      "url": "https://soundsandcolours.com/",
+      "rss": null,
+      "categories": [
+        "music",
+        "film",
+        "art",
+        "culture"
+      ],
+      "region": "Latin America & Caribbean",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "zupi",
+      "name": "Zupi",
+      "url": "https://zupi.co/",
+      "rss": null,
+      "categories": [
+        "art",
+        "design",
+        "illustration",
+        "street_art"
+      ],
+      "region": "Brazil",
+      "language": "pt,en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "abcdesign",
+      "name": "abcDesign",
+      "url": "https://www.abcdesign.com.br/",
+      "rss": null,
+      "categories": [
+        "design",
+        "product_design"
+      ],
+      "region": "Brazil",
+      "language": "pt",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "materia",
+      "name": "Materia",
+      "url": "https://materia.press/",
+      "rss": null,
+      "categories": [
+        "art",
+        "architecture",
+        "design",
+        "craft"
+      ],
+      "region": "Mexico / Latin America",
+      "language": "es,en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "art-in-culture",
+      "name": "Art in Culture",
+      "url": "https://artinculture.kr/",
+      "rss": null,
+      "categories": [
+        "art",
+        "visual_culture"
+      ],
+      "region": "South Korea",
+      "language": "ko,en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "debaser",
+      "name": "Debaser Magazine",
+      "url": "https://debasermagazine.com/",
+      "rss": null,
+      "categories": [
+        "music",
+        "art",
+        "culture"
+      ],
+      "region": "South Korea",
+      "language": "en,ko",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "sketchure",
+      "name": "Sketchure",
+      "url": "https://sketchure.net/",
+      "rss": null,
+      "categories": [
+        "art",
+        "design",
+        "architecture",
+        "visual_culture"
+      ],
+      "region": "South Korea / Global",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "udcy",
+      "name": "UDCY",
+      "url": "https://udcy.me/en",
+      "rss": null,
+      "categories": [
+        "music",
+        "film",
+        "culture"
+      ],
+      "region": "South Korea",
+      "language": "ko,en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "visla",
+      "name": "VISLA Magazine",
+      "url": "https://visla.kr/",
+      "rss": null,
+      "categories": [
+        "street_culture",
+        "art",
+        "music",
+        "fashion"
+      ],
+      "region": "South Korea",
+      "language": "ko",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "ment-magazine",
+      "name": "MENT Magazine",
+      "url": "https://www.mentmagazine.com/",
+      "rss": null,
+      "categories": [
+        "film",
+        "music",
+        "media",
+        "culture"
+      ],
+      "region": "South Korea / Diaspora",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "leap",
+      "name": "LEAP",
+      "url": "https://www.leapleapleap.com/",
+      "rss": null,
+      "categories": [
+        "art",
+        "architecture",
+        "film",
+        "culture"
+      ],
+      "region": "China",
+      "language": "zh,en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "randian",
+      "name": "Randian",
+      "url": "https://www.randian-online.com/",
+      "rss": null,
+      "categories": [
+        "art",
+        "architecture",
+        "design",
+        "film"
+      ],
+      "region": "China",
+      "language": "zh,en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "sixth-tone",
+      "name": "Sixth Tone",
+      "url": "https://www.sixthtone.com/",
+      "rss": null,
+      "categories": [
+        "culture",
+        "art",
+        "technology",
+        "society"
+      ],
+      "region": "China",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "revista-anfibia",
+      "name": "Revista Anfibia",
+      "url": "https://www.revistaanfibia.com/",
+      "rss": null,
+      "categories": [
+        "culture",
+        "film",
+        "art",
+        "technology"
+      ],
+      "region": "Argentina / Latin America",
+      "language": "es",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "el-malpensante",
+      "name": "El Malpensante",
+      "url": "https://elmalpensante.com/",
+      "rss": null,
+      "categories": [
+        "culture",
+        "literature",
+        "film",
+        "music",
+        "art",
+        "design"
+      ],
+      "region": "Colombia / Latin America",
+      "language": "es",
       "priority": "A",
       "monitoring": "site_review",
       "active": true
