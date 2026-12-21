@@ -5,7 +5,8 @@ a{color:inherit}
 #site-header{height:136px}
 .site-header{position:fixed;inset:0 0 auto;z-index:1000;display:flex;align-items:center;width:100%;height:136px;padding:18px 34px;background:#fff;border-bottom:1px solid #e8e8e8}
 .site-brand{display:flex;align-items:flex-end;gap:18px;width:max-content;max-width:100%;line-height:0;text-decoration:none}
-.site-logo{display:block;width:250px;height:auto;max-width:calc(100vw - 150px);object-fit:contain}\n.site-endorsement{display:block;width:112px;height:auto;max-width:28vw;object-fit:contain;margin-bottom:5px}
+.site-logo{display:block;width:250px;height:auto;max-width:calc(100vw - 150px);object-fit:contain}
+.site-endorsement{display:block;width:112px;height:auto;max-width:28vw;object-fit:contain;margin-bottom:5px}
 .home-wrap{max-width:1240px;margin:0 auto;padding:36px 34px}
 .section-kicker{font:11px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#666;border-bottom:1px solid #111;padding-bottom:12px}
 .lead-card{display:block;padding:38px 0;border-bottom:0}
@@ -34,7 +35,9 @@ a{color:inherit}
 @media(max-width:700px){
   #site-header{height:112px}
   .site-header{height:112px;padding:12px 20px}
-  .site-brand{gap:10px}\n  .site-logo{width:180px;max-width:calc(100vw - 125px)}\n  .site-endorsement{width:78px;max-width:24vw;margin-bottom:3px}
+  .site-brand{gap:10px}
+  .site-logo{width:180px;max-width:calc(100vw - 125px)}
+  .site-endorsement{width:78px;max-width:24vw;margin-bottom:3px}
   .home-wrap{padding:25px 20px}
   .lead-card{display:block}
   .archive{grid-template-columns:1fr}
