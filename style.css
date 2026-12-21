@@ -15,3 +15,15 @@
 .home-wrap{padding-top:128px}
 .article-wrap{margin-top:0;padding-top:128px}
 @media(max-width:700px){.site-header{min-height:86px;padding:16px 20px}.site-logo{width:300px;max-height:42px}.home-wrap{padding-top:112px}.article-wrap{padding-top:110px;margin-top:0}}
+
+/* Logo size: 2.5× the previous desktop and mobile dimensions. */
+.site-header{min-height:124px;padding:24px 34px}
+.site-logo{width:950px;max-width:100%;max-height:none;height:auto}
+.home-wrap{padding-top:160px}
+.article-wrap{padding-top:160px}
+@media(max-width:700px){
+  .site-header{min-height:104px;padding:18px 20px}
+  .site-logo{width:750px;max-width:100%;max-height:none;height:auto}
+  .home-wrap{padding-top:136px}
+  .article-wrap{padding-top:136px;margin-top:0}
+}
