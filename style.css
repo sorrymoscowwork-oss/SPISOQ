@@ -27,3 +27,16 @@
   .home-wrap{padding-top:136px}
   .article-wrap{padding-top:136px;margin-top:0}
 }
+
+
+/* Final responsive logo sizing — explicit viewport-relative sizing avoids flex intrinsic-size clipping. */
+.site-header{box-sizing:border-box;min-height:124px;padding:20px 34px;display:flex;align-items:center;overflow:visible}
+.site-header>a{display:flex;align-items:center;flex:0 1 auto;width:min(950px, calc(100vw - 68px));max-width:none;min-width:0}
+.site-header .site-logo{display:block!important;width:100%!important;max-width:none!important;height:auto!important;max-height:none!important;flex:none;object-fit:contain}
+.home-wrap,.article-wrap{padding-top:160px}
+@media(max-width:700px){
+ .site-header{min-height:104px;padding:14px 20px}
+ .site-header>a{width:calc(100vw - 40px);max-width:none}
+ .site-header .site-logo{width:100%!important;max-width:none!important;height:auto!important;max-height:none!important}
+ .home-wrap,.article-wrap{padding-top:136px}
+}
