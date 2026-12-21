@@ -4,8 +4,11 @@ a{color:inherit}
 /* Shared masthead: markup lives only in /header.html. */
 #site-header{height:136px}
 .site-header{position:fixed;inset:0 0 auto;z-index:1000;display:flex;align-items:center;width:100%;height:136px;padding:18px 34px;background:#fff;border-bottom:1px solid #e8e8e8}
-.site-brand{display:flex;align-items:center;width:520px;max-width:100%;line-height:0;text-decoration:none}
+.site-brand-lockup{position:relative;display:block;width:520px;max-width:100%;line-height:0}
 .site-logo{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}
+.site-logo-link{position:absolute;top:0;bottom:0;display:block;z-index:1}
+.site-logo-link-spisoq{left:0;width:35%}
+.site-logo-link-prycot{right:0;width:29%}
 .home-wrap{max-width:1240px;margin:0 auto;padding:36px 34px}
 .section-kicker{font:11px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#666;border-bottom:1px solid #111;padding-bottom:12px}
 .lead-card{display:block;padding:38px 0;border-bottom:0}
@@ -34,7 +37,7 @@ a{color:inherit}
 @media(max-width:700px){
   #site-header{height:78px}
   .site-header{height:78px;padding:8px 20px}
-  .site-brand{width:min(330px,calc(100vw - 40px))}
+  .site-brand-lockup{width:min(330px,calc(100vw - 40px))}
   .home-wrap{padding:25px 20px}
   .lead-card{display:block}
   .archive{grid-template-columns:1fr}
