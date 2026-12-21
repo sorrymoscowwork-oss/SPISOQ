@@ -6,7 +6,7 @@
       "id": "artreview",
       "name": "ArtReview",
       "url": "https://artreview.com/",
-      "rss": "https://artreview.com/feed/",
+      "rss": "https://artreview.com/rss.xml",
       "categories": [
         "art"
       ],
@@ -48,7 +48,7 @@
       "id": "e-flux",
       "name": "e-flux",
       "url": "https://www.e-flux.com/",
-      "rss": "https://www.e-flux.com/announcements/feed/rss/",
+      "rss": "https://www.e-flux.com/feed.xml",
       "categories": [
         "art"
       ],
@@ -62,7 +62,7 @@
       "id": "hyperallergic",
       "name": "Hyperallergic",
       "url": "https://hyperallergic.com/",
-      "rss": "https://hyperallergic.com/feed/",
+      "rss": "https://hyperallergic.com/latest/rss/",
       "categories": [
         "art"
       ],
@@ -258,14 +258,14 @@
       "id": "it-s-psychedelic-baby",
       "name": "It's Psychedelic Baby!",
       "url": "https://www.psychedelicbabymag.com/",
-      "rss": "https://www.psychedelicbabymag.com/feed",
+      "rss": null,
       "categories": [
         "music"
       ],
       "region": "Global",
       "language": "en",
       "priority": "B",
-      "monitoring": "rss",
+      "monitoring": "site_review",
       "active": true
     },
     {
@@ -482,7 +482,7 @@
       "id": "dezeen",
       "name": "Dezeen",
       "url": "https://www.dezeen.com/",
-      "rss": "https://www.dezeen.com/feed/",
+      "rss": "https://www.dezeen.com/art/feed/",
       "categories": [
         "design"
       ],
@@ -1014,7 +1014,7 @@
       "id": "juxtapoz",
       "name": "Juxtapoz",
       "url": "https://www.juxtapoz.com/",
-      "rss": "https://www.juxtapoz.com/rss",
+      "rss": "https://www.juxtapoz.com/news/feed.xml",
       "categories": [
         "street_art"
       ],
