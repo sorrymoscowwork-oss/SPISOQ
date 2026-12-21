@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "purpose": "Select one distinctive, well-sourced cultural story for SPISOQ daily publication. The source list is a discovery map, not an instruction to republish or translate source articles.",
+  "daily_target": 1,
+  "publication_time": "10:00",
+  "timezone": "Africa/Cairo",
+  "tiers": {
+    "A": {
+      "name": "Core discovery",
+      "share_of_editorial_attention": "first pass",
+      "review_frequency": "daily",
+      "rule": "Scan first. Prioritize original reporting, specialist criticism, unusual details, overlooked creators, scenes, objects, techniques and cultural context."
+    },
+    "B": {
+      "name": "Secondary discovery",
+      "share_of_editorial_attention": "second pass",
+      "review_frequency": "2-3 times weekly",
+      "rule": "Review after A. Select only when the story adds a distinct angle, emerging scene, strong visual work or meaningful specialist detail."
+    },
+    "C": {
+      "name": "Context and reference",
+      "share_of_editorial_attention": "on demand",
+      "review_frequency": "weekly or as needed",
+      "rule": "Use for background, archives, releases, event context and fact-checking. Do not spend the first daily scan here."
+    }
+  },
+  "story_selection": [
+    "Prefer a specific, surprising, verifiable story over a broad announcement or generic trend summary.",
+    "Look for a distinctive detail: process, material, technology, provenance, overlooked history, local scene, unusual collaboration, restoration, experiment or cultural consequence.",
+    "Prioritize geographic and cultural diversity over defaulting to US/UK coverage; actively consider Latin America, South Korea, China and other underrepresented regions.",
+    "Do not select a story solely because it is recent or popular. Relevance, originality and editorial value matter more.",
+    "For a candidate, verify the key facts against the original source and, where possible, at least one independent source.",
+    "Write an original concise synthesis. Do not copy or translate full articles. Link and attribute the original reporting.",
+    "Use images only when reuse is licensed or permission is available. A working hotlink is not proof of image-use rights.",
+    "If no candidate meets the quality threshold, do not fill the slot with weak content; publish only after a qualifying story is found."
+  ],
+  "quality_gate": {
+    "minimum_checks": [
+      "clear factual basis",
+      "specific editorial angle",
+      "credible primary or specialist source",
+      "publication date checked",
+      "original link and attribution",
+      "image rights checked"
+    ],
+    "reject_if": [
+      "rewritten press release with no added context",
+      "unverified viral claim",
+      "duplicate of a recently published SPISOQ story",
+      "full-article translation or close paraphrase",
+      "generic trend piece with no concrete example"
+    ]
+  },
+  "geographic_balance": "Track region of origin of selected stories over a rolling 30-day period. Avoid treating the number of sources in the registry as a quota; actively seek non-Western stories when editorially strong.",
+  "language_policy": "Research in the source language where possible. Draft the master story in English, then translate the approved SPISOQ text into Russian, French, Italian, German and Spanish.",
+  "publication_workflow": [
+    "scan A-tier sources",
+    "review B-tier sources",
+    "consult C-tier sources when useful",
+    "shortlist candidates",
+    "verify facts and image rights",
+    "write original English synthesis with source links",
+    "translate approved copy into five additional languages",
+    "publish at 10:00 Africa/Cairo"
+  ]
+}

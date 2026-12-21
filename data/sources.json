@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "description": "Curated SPISOQ editorial source registry: 80 selected publications and platforms across global culture, with dedicated Latin American, South Korean and Chinese coverage. RSS URLs are candidates and must pass live validation.",
+  "description": "Curated SPISOQ editorial source registry: 80 sources with A/B/C editorial tiers and review cadence. RSS URLs are candidates and must pass live validation.",
   "sources": [
     {
       "id": "artreview",
@@ -14,7 +14,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "frieze",
@@ -28,7 +31,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "ocula",
@@ -40,9 +46,12 @@
       ],
       "region": "Asia-Pacific",
       "language": "en",
-      "priority": "A",
+      "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "e-flux",
@@ -56,7 +65,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "hyperallergic",
@@ -68,9 +80,12 @@
       ],
       "region": "North America",
       "language": "en",
-      "priority": "A",
+      "priority": "B",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "flash-art",
@@ -84,7 +99,10 @@
       "language": "en",
       "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "the-art-newspaper",
@@ -98,7 +116,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "artsy",
@@ -110,9 +131,12 @@
       ],
       "region": "Global",
       "language": "en",
-      "priority": "B",
+      "priority": "C",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Context and reference source: use selectively for background, archive, releases, events or fact-checking; not part of the first daily scan.",
+      "review_frequency": "weekly_or_as_needed",
+      "editorial_role": "context_reference"
     },
     {
       "id": "it-s-nice-that",
@@ -124,9 +148,12 @@
       ],
       "region": "UK",
       "language": "en",
-      "priority": "A",
+      "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "the-wire",
@@ -140,7 +167,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "resident-advisor",
@@ -154,7 +184,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "bandcamp-daily",
@@ -168,7 +201,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "electronic-beats",
@@ -182,7 +218,10 @@
       "language": "en",
       "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "crack-magazine",
@@ -196,7 +235,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "mixmag",
@@ -210,7 +252,10 @@
       "language": "en",
       "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "the-quietus",
@@ -224,7 +269,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "igloo-magazine",
@@ -238,7 +286,10 @@
       "language": "en",
       "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "it-s-psychedelic-baby",
@@ -250,9 +301,12 @@
       ],
       "region": "Global",
       "language": "en",
-      "priority": "B",
+      "priority": "C",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Context and reference source: use selectively for background, archive, releases, events or fact-checking; not part of the first daily scan.",
+      "review_frequency": "weekly_or_as_needed",
+      "editorial_role": "context_reference"
     },
     {
       "id": "sight-and-sound",
@@ -266,7 +320,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "mubi-notebook",
@@ -280,7 +337,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "film-comment",
@@ -294,7 +354,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "cinema-scope",
@@ -308,7 +371,10 @@
       "language": "en",
       "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "little-white-lies",
@@ -320,9 +386,12 @@
       ],
       "region": "UK",
       "language": "en",
-      "priority": "B",
+      "priority": "C",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Context and reference source: use selectively for background, archive, releases, events or fact-checking; not part of the first daily scan.",
+      "review_frequency": "weekly_or_as_needed",
+      "editorial_role": "context_reference"
     },
     {
       "id": "the-film-stage",
@@ -336,7 +405,10 @@
       "language": "en",
       "priority": "B",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "senses-of-cinema",
@@ -350,7 +422,10 @@
       "language": "en",
       "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "indiewire",
@@ -364,7 +439,10 @@
       "language": "en",
       "priority": "B",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "filmmaker-magazine",
@@ -378,7 +456,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "nowness",
@@ -392,7 +473,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "creative-review",
@@ -404,9 +488,12 @@
       ],
       "region": "UK",
       "language": "en",
-      "priority": "A",
+      "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "eye-magazine",
@@ -418,9 +505,12 @@
       ],
       "region": "UK",
       "language": "en",
-      "priority": "A",
+      "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "designboom",
@@ -434,7 +524,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "dezeen",
@@ -448,7 +541,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "wallpaper",
@@ -460,9 +556,12 @@
       ],
       "region": "UK",
       "language": "en",
-      "priority": "B",
+      "priority": "C",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Context and reference source: use selectively for background, archive, releases, events or fact-checking; not part of the first daily scan.",
+      "review_frequency": "weekly_or_as_needed",
+      "editorial_role": "context_reference"
     },
     {
       "id": "disegno",
@@ -476,7 +575,10 @@
       "language": "en",
       "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "colossal",
@@ -488,9 +590,12 @@
       ],
       "region": "North America",
       "language": "en",
-      "priority": "A",
+      "priority": "B",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "creative-boom",
@@ -504,7 +609,10 @@
       "language": "en",
       "priority": "B",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "the-architectural-review",
@@ -518,7 +626,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "archdaily",
@@ -532,7 +643,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "failed-architecture",
@@ -546,7 +660,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "the-funambulist",
@@ -560,7 +677,10 @@
       "language": "en",
       "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "evolo",
@@ -572,9 +692,12 @@
       ],
       "region": "Global",
       "language": "en",
-      "priority": "B",
+      "priority": "C",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Context and reference source: use selectively for background, archive, releases, events or fact-checking; not part of the first daily scan.",
+      "review_frequency": "weekly_or_as_needed",
+      "editorial_role": "context_reference"
     },
     {
       "id": "aperture",
@@ -588,7 +711,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "british-journal-of-photography",
@@ -602,7 +728,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "foam-magazine",
@@ -616,7 +745,10 @@
       "language": "en",
       "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "lensculture",
@@ -628,9 +760,12 @@
       ],
       "region": "Global",
       "language": "en",
-      "priority": "B",
+      "priority": "C",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Context and reference source: use selectively for background, archive, releases, events or fact-checking; not part of the first daily scan.",
+      "review_frequency": "weekly_or_as_needed",
+      "editorial_role": "context_reference"
     },
     {
       "id": "petapixel",
@@ -642,9 +777,12 @@
       ],
       "region": "North America",
       "language": "en",
-      "priority": "B",
+      "priority": "C",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Context and reference source: use selectively for background, archive, releases, events or fact-checking; not part of the first daily scan.",
+      "review_frequency": "weekly_or_as_needed",
+      "editorial_role": "context_reference"
     },
     {
       "id": "dazed",
@@ -658,7 +796,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "032c",
@@ -672,7 +813,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "hypebeast",
@@ -684,9 +828,12 @@
       ],
       "region": "Hong Kong",
       "language": "en",
-      "priority": "B",
+      "priority": "C",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Context and reference source: use selectively for background, archive, releases, events or fact-checking; not part of the first daily scan.",
+      "review_frequency": "weekly_or_as_needed",
+      "editorial_role": "context_reference"
     },
     {
       "id": "document-journal",
@@ -700,7 +847,10 @@
       "language": "en",
       "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "showstudio",
@@ -712,9 +862,12 @@
       ],
       "region": "UK",
       "language": "en",
-      "priority": "B",
+      "priority": "C",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Context and reference source: use selectively for background, archive, releases, events or fact-checking; not part of the first daily scan.",
+      "review_frequency": "weekly_or_as_needed",
+      "editorial_role": "context_reference"
     },
     {
       "id": "another-magazine",
@@ -726,9 +879,12 @@
       ],
       "region": "UK",
       "language": "en",
-      "priority": "B",
+      "priority": "C",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Context and reference source: use selectively for background, archive, releases, events or fact-checking; not part of the first daily scan.",
+      "review_frequency": "weekly_or_as_needed",
+      "editorial_role": "context_reference"
     },
     {
       "id": "core77",
@@ -740,9 +896,12 @@
       ],
       "region": "North America",
       "language": "en",
-      "priority": "A",
+      "priority": "B",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "ieee-spectrum",
@@ -756,7 +915,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "hackaday",
@@ -768,9 +930,12 @@
       ],
       "region": "North America",
       "language": "en",
-      "priority": "A",
+      "priority": "C",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Context and reference source: use selectively for background, archive, releases, events or fact-checking; not part of the first daily scan.",
+      "review_frequency": "weekly_or_as_needed",
+      "editorial_role": "context_reference"
     },
     {
       "id": "low-tech-magazine",
@@ -784,7 +949,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "create-digital-music",
@@ -798,7 +966,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "synthtopia",
@@ -810,9 +981,12 @@
       ],
       "region": "North America",
       "language": "en",
-      "priority": "B",
+      "priority": "C",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Context and reference source: use selectively for background, archive, releases, events or fact-checking; not part of the first daily scan.",
+      "review_frequency": "weekly_or_as_needed",
+      "editorial_role": "context_reference"
     },
     {
       "id": "juxtapoz",
@@ -826,7 +1000,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "street-art-news",
@@ -838,9 +1015,12 @@
       ],
       "region": "Global",
       "language": "en",
-      "priority": "B",
+      "priority": "C",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Context and reference source: use selectively for background, archive, releases, events or fact-checking; not part of the first daily scan.",
+      "review_frequency": "weekly_or_as_needed",
+      "editorial_role": "context_reference"
     },
     {
       "id": "rest-of-world",
@@ -854,7 +1034,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "rss",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "m-magazine",
@@ -866,9 +1049,12 @@
       ],
       "region": "Hong Kong",
       "language": "en",
-      "priority": "A",
+      "priority": "C",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Context and reference source: use selectively for background, archive, releases, events or fact-checking; not part of the first daily scan.",
+      "review_frequency": "weekly_or_as_needed",
+      "editorial_role": "context_reference"
     },
     {
       "id": "artasiapacific",
@@ -882,7 +1068,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "artnexus",
@@ -897,7 +1086,10 @@
       "language": "en,es",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "arte-al-dia",
@@ -912,7 +1104,10 @@
       "language": "es,en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "sounds-and-colours",
@@ -929,7 +1124,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "zupi",
@@ -946,7 +1144,10 @@
       "language": "pt,en",
       "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "abcdesign",
@@ -959,9 +1160,12 @@
       ],
       "region": "Brazil",
       "language": "pt",
-      "priority": "B",
+      "priority": "C",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Context and reference source: use selectively for background, archive, releases, events or fact-checking; not part of the first daily scan.",
+      "review_frequency": "weekly_or_as_needed",
+      "editorial_role": "context_reference"
     },
     {
       "id": "materia",
@@ -978,7 +1182,10 @@
       "language": "es,en",
       "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "art-in-culture",
@@ -993,7 +1200,10 @@
       "language": "ko,en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "debaser",
@@ -1009,7 +1219,10 @@
       "language": "en,ko",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "sketchure",
@@ -1026,7 +1239,10 @@
       "language": "en",
       "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "udcy",
@@ -1042,7 +1258,10 @@
       "language": "ko,en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "visla",
@@ -1059,7 +1278,10 @@
       "language": "ko",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "ment-magazine",
@@ -1076,7 +1298,10 @@
       "language": "en",
       "priority": "B",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Secondary discovery source: useful for selected stories, emerging scenes, visual projects and specialist coverage; review after the core tier.",
+      "review_frequency": "2-3_times_weekly",
+      "editorial_role": "secondary_discovery"
     },
     {
       "id": "leap",
@@ -1093,7 +1318,10 @@
       "language": "zh,en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "randian",
@@ -1110,7 +1338,10 @@
       "language": "zh,en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "sixth-tone",
@@ -1127,7 +1358,10 @@
       "language": "en",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "revista-anfibia",
@@ -1144,7 +1378,10 @@
       "language": "es",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     },
     {
       "id": "el-malpensante",
@@ -1163,7 +1400,11 @@
       "language": "es",
       "priority": "A",
       "monitoring": "site_review",
-      "active": true
+      "active": true,
+      "priority_reason": "Core editorial source: strong potential for distinctive stories, criticism, original reporting, specialist knowledge or under-covered regional culture.",
+      "review_frequency": "daily",
+      "editorial_role": "core_discovery"
     }
-  ]
+  ],
+  "editorial_policy_version": 1
 }
