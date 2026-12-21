@@ -6,3 +6,12 @@
 
 /* One shared fixed masthead across all SPISOQ pages. */
 .site-header{position:fixed;top:0;left:0;right:0;z-index:1000;background:#fff;padding:16px 34px;min-height:76px;border-bottom:1px solid #e8e8e8}.site-logo{width:150px;height:auto}.home-wrap{padding-top:112px}.article-wrap{margin-top:0;padding-top:112px}@media(max-width:700px){.site-header{padding:12px 20px;min-height:58px}.site-logo{width:126px}.home-wrap{padding-top:83px}.article-wrap{padding-top:82px;margin-top:0}}
+
+
+/* Unified SPISOQ masthead and readable wordmark on every page. */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;align-items:center;min-height:92px;padding:18px 34px;background:#fff;border-bottom:1px solid #e8e8e8}
+.site-header>a{display:inline-flex;align-items:center;line-height:0}
+.site-logo{display:block;width:380px;max-width:100%;height:auto;max-height:46px;object-fit:contain;object-position:left center}
+.home-wrap{padding-top:128px}
+.article-wrap{margin-top:0;padding-top:128px}
+@media(max-width:700px){.site-header{min-height:86px;padding:16px 20px}.site-logo{width:300px;max-height:42px}.home-wrap{padding-top:112px}.article-wrap{padding-top:110px;margin-top:0}}
