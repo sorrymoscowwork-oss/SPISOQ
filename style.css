@@ -3,3 +3,6 @@
 @media(max-width:700px){.lead-card-link,.lead-card-link *,.archive-card-link,.archive-card-link *{text-decoration:none!important}.lead-card-link .read-link,.archive-card-link .read-link{border:0;text-decoration:none!important}}
 
 @media(max-width:700px){.site-header{position:fixed;top:0;left:0;right:0;z-index:1000;background:#fff;padding:14px 20px;min-height:58px}.site-logo{width:126px}.home-wrap{padding-top:83px}.article-wrap{padding-top:58px;margin-top:0}.site-header+main{scroll-margin-top:72px}}
+
+/* One shared fixed masthead across all SPISOQ pages. */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:1000;background:#fff;padding:16px 34px;min-height:76px;border-bottom:1px solid #e8e8e8}.site-logo{width:150px;height:auto}.home-wrap{padding-top:112px}.article-wrap{margin-top:0;padding-top:112px}@media(max-width:700px){.site-header{padding:12px 20px;min-height:58px}.site-logo{width:126px}.home-wrap{padding-top:83px}.article-wrap{padding-top:82px;margin-top:0}}
