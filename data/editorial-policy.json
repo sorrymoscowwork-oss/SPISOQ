@@ -31,7 +31,6 @@
     "Do not select a story solely because it is recent or popular. Relevance, originality and editorial value matter more.",
     "For a candidate, verify the key facts against the original source and, where possible, at least one independent source.",
     "Write an original concise synthesis. Do not copy or translate full articles. Link and attribute the original reporting.",
-    "Use images only when reuse is licensed or permission is available. A working hotlink is not proof of image-use rights.",
     "If no candidate meets the quality threshold, do not fill the slot with weak content; publish only after a qualifying story is found."
   ],
   "quality_gate": {
@@ -40,8 +39,7 @@
       "specific editorial angle",
       "credible primary or specialist source",
       "publication date checked",
-      "original link and attribution",
-      "image rights checked"
+      "original link and attribution"
     ],
     "reject_if": [
       "rewritten press release with no added context",
@@ -58,9 +56,13 @@
     "review B-tier sources",
     "consult C-tier sources when useful",
     "shortlist candidates",
-    "verify facts and image rights",
+    "publish text-only article with original source links",
     "write original English synthesis with source links",
     "translate approved copy into five additional languages",
     "publish at 10:00 Africa/Cairo"
-  ]
+  ],
+  "format_policy": {
+    "visuals": "Text-only publication. No photographs, illustrations, thumbnails, image embeds, image backgrounds or other editorial imagery. The SPISOQ wordmark is the only graphic brand asset.",
+    "links": "Article cards and headlines are clickable and open the full article. Original reporting is linked in the source note."
+  }
 }

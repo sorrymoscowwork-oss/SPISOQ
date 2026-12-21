@@ -13,7 +13,7 @@
 2. Open the original reporting and verify the facts. Look for an independent corroborating source where possible.
 3. Choose one distinctive story. Reject duplicates, generic announcements and weakly sourced claims.
 4. Create `data/articles/<slug>.json` using the existing article schema: metadata plus `translations` for `en`, `ru`, `fr`, `it`, `de`, and `es`. Write original SPISOQ copy; do not translate or reproduce a full source article.
-5. Verify image reuse rights before adding any image URL. A hotlink is not a licence. If rights are unclear, leave the image absent.
+5. Keep the publication text-only. Do not add photographs, illustrations, thumbnails, image embeds or image backgrounds.
 6. Commit and push the article JSON. GitHub Actions builds its static article page and updates `data/articles-index.json`; GitHub Pages serves the result.
 
 ## Local commands
@@ -24,3 +24,7 @@ python3 scripts/build_site.py
 ```
 
 The discovery script can be forced during local testing with `FORCE_DISCOVERY=true python3 scripts/discover.py`.
+
+## Format policy
+
+SPISOQ is a text-only publication. Do not add photographs, illustrations, thumbnails, image embeds, image backgrounds or other editorial imagery. The SPISOQ wordmark is the only graphic brand asset. On the homepage, the full lead story card and each archive card are clickable and open the corresponding article.
