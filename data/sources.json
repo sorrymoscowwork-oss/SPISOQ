@@ -1,0 +1,1126 @@
+{
+  "version": 1,
+  "description": "SPISOQ editorial source registry; RSS URLs are candidates and must pass live validation.",
+  "sources": [
+    {
+      "id": "artreview",
+      "name": "ArtReview",
+      "url": "https://artreview.com/",
+      "rss": "https://artreview.com/feed/",
+      "categories": [
+        "art"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "frieze",
+      "name": "Frieze",
+      "url": "https://www.frieze.com/",
+      "rss": null,
+      "categories": [
+        "art"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "ocula",
+      "name": "Ocula",
+      "url": "https://ocula.com/",
+      "rss": null,
+      "categories": [
+        "art"
+      ],
+      "region": "Asia-Pacific",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "e-flux",
+      "name": "e-flux",
+      "url": "https://www.e-flux.com/",
+      "rss": "https://www.e-flux.com/announcements/feed/rss/",
+      "categories": [
+        "art"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "hyperallergic",
+      "name": "Hyperallergic",
+      "url": "https://hyperallergic.com/",
+      "rss": "https://hyperallergic.com/feed/",
+      "categories": [
+        "art"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "flash-art",
+      "name": "Flash Art",
+      "url": "https://flash---art.com/",
+      "rss": null,
+      "categories": [
+        "art"
+      ],
+      "region": "Europe",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "the-art-newspaper",
+      "name": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/",
+      "rss": "https://www.theartnewspaper.com/rss.xml",
+      "categories": [
+        "art"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "artsy",
+      "name": "Artsy",
+      "url": "https://www.artsy.net/",
+      "rss": null,
+      "categories": [
+        "art"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "aesthetica",
+      "name": "Aesthetica",
+      "url": "https://aestheticamagazine.com/",
+      "rss": null,
+      "categories": [
+        "art"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "it-s-nice-that",
+      "name": "It's Nice That",
+      "url": "https://www.itsnicethat.com/",
+      "rss": null,
+      "categories": [
+        "design"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "the-wire",
+      "name": "The Wire",
+      "url": "https://www.thewire.co.uk/",
+      "rss": null,
+      "categories": [
+        "music"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "resident-advisor",
+      "name": "Resident Advisor",
+      "url": "https://ra.co/",
+      "rss": null,
+      "categories": [
+        "music"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "bandcamp-daily",
+      "name": "Bandcamp Daily",
+      "url": "https://daily.bandcamp.com/",
+      "rss": null,
+      "categories": [
+        "music"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "electronic-beats",
+      "name": "Electronic Beats",
+      "url": "https://www.electronicbeats.net/",
+      "rss": null,
+      "categories": [
+        "music"
+      ],
+      "region": "Europe",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "crack-magazine",
+      "name": "Crack Magazine",
+      "url": "https://crackmagazine.net/",
+      "rss": "https://crackmagazine.net/feed/",
+      "categories": [
+        "music"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "mixmag",
+      "name": "Mixmag",
+      "url": "https://mixmag.net/",
+      "rss": null,
+      "categories": [
+        "music"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "the-quietus",
+      "name": "The Quietus",
+      "url": "https://thequietus.com/",
+      "rss": null,
+      "categories": [
+        "music"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "igloo-magazine",
+      "name": "Igloo Magazine",
+      "url": "https://igloomag.com/",
+      "rss": null,
+      "categories": [
+        "music"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "it-s-psychedelic-baby",
+      "name": "It's Psychedelic Baby!",
+      "url": "https://www.psychedelicbabymag.com/",
+      "rss": "https://www.psychedelicbabymag.com/feed",
+      "categories": [
+        "music"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "sight-and-sound",
+      "name": "Sight and Sound",
+      "url": "https://www.bfi.org.uk/sight-and-sound",
+      "rss": null,
+      "categories": [
+        "film"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "mubi-notebook",
+      "name": "MUBI Notebook",
+      "url": "https://mubi.com/notebook",
+      "rss": null,
+      "categories": [
+        "film"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "film-comment",
+      "name": "Film Comment",
+      "url": "https://www.filmcomment.com/",
+      "rss": null,
+      "categories": [
+        "film"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "cinema-scope",
+      "name": "Cinema Scope",
+      "url": "https://cinema-scope.com/",
+      "rss": null,
+      "categories": [
+        "film"
+      ],
+      "region": "Canada",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "little-white-lies",
+      "name": "Little White Lies",
+      "url": "https://lwlies.com/",
+      "rss": null,
+      "categories": [
+        "film"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "the-film-stage",
+      "name": "The Film Stage",
+      "url": "https://thefilmstage.com/",
+      "rss": "https://thefilmstage.com/feed/",
+      "categories": [
+        "film"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "senses-of-cinema",
+      "name": "Senses of Cinema",
+      "url": "https://www.sensesofcinema.com/",
+      "rss": null,
+      "categories": [
+        "film"
+      ],
+      "region": "Australia",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "indiewire",
+      "name": "IndieWire",
+      "url": "https://www.indiewire.com/",
+      "rss": "https://www.indiewire.com/feed/",
+      "categories": [
+        "film"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "filmmaker-magazine",
+      "name": "Filmmaker Magazine",
+      "url": "https://filmmakermagazine.com/",
+      "rss": "https://filmmakermagazine.com/feed/",
+      "categories": [
+        "film"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "nowness",
+      "name": "NOWNESS",
+      "url": "https://www.nowness.com/",
+      "rss": null,
+      "categories": [
+        "film"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "creative-review",
+      "name": "Creative Review",
+      "url": "https://www.creativereview.co.uk/",
+      "rss": null,
+      "categories": [
+        "design"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "eye-magazine",
+      "name": "Eye Magazine",
+      "url": "https://www.eyemagazine.com/",
+      "rss": null,
+      "categories": [
+        "design"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "the-brand-identity",
+      "name": "The Brand Identity",
+      "url": "https://the-brandidentity.com/",
+      "rss": null,
+      "categories": [
+        "design"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "aiga-eye-on-design",
+      "name": "AIGA Eye on Design",
+      "url": "https://eyeondesign.aiga.org/",
+      "rss": null,
+      "categories": [
+        "design"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "designboom",
+      "name": "Designboom",
+      "url": "https://www.designboom.com/",
+      "rss": "https://www.designboom.com/feed/",
+      "categories": [
+        "design"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "dezeen",
+      "name": "Dezeen",
+      "url": "https://www.dezeen.com/",
+      "rss": "https://www.dezeen.com/feed/",
+      "categories": [
+        "design"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "wallpaper",
+      "name": "Wallpaper*",
+      "url": "https://www.wallpaper.com/",
+      "rss": null,
+      "categories": [
+        "design"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "disegno",
+      "name": "Disegno",
+      "url": "https://disegnojournal.com/",
+      "rss": null,
+      "categories": [
+        "design"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "colossal",
+      "name": "Colossal",
+      "url": "https://www.thisiscolossal.com/",
+      "rss": "https://www.thisiscolossal.com/feed/",
+      "categories": [
+        "art"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "creative-boom",
+      "name": "Creative Boom",
+      "url": "https://www.creativeboom.com/",
+      "rss": "https://www.creativeboom.com/feed/",
+      "categories": [
+        "design"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "the-architectural-review",
+      "name": "The Architectural Review",
+      "url": "https://www.architectural-review.com/",
+      "rss": null,
+      "categories": [
+        "architecture"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "archdaily",
+      "name": "ArchDaily",
+      "url": "https://www.archdaily.com/",
+      "rss": "https://www.archdaily.com/rss",
+      "categories": [
+        "architecture"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "the-plan",
+      "name": "The Plan",
+      "url": "https://www.theplan.it/",
+      "rss": null,
+      "categories": [
+        "architecture"
+      ],
+      "region": "Italy",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "failed-architecture",
+      "name": "Failed Architecture",
+      "url": "https://failedarchitecture.com/",
+      "rss": null,
+      "categories": [
+        "architecture"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "landscape-architecture-magazine",
+      "name": "Landscape Architecture Magazine",
+      "url": "https://landscapearchitecturemagazine.org/",
+      "rss": null,
+      "categories": [
+        "architecture"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "world-architecture-community",
+      "name": "World Architecture Community",
+      "url": "https://worldarchitecture.org/",
+      "rss": null,
+      "categories": [
+        "architecture"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "the-funambulist",
+      "name": "The Funambulist",
+      "url": "https://thefunambulist.net/",
+      "rss": null,
+      "categories": [
+        "architecture"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "evolo",
+      "name": "eVolo",
+      "url": "https://www.evolo.us/",
+      "rss": null,
+      "categories": [
+        "architecture"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "aperture",
+      "name": "Aperture",
+      "url": "https://aperture.org/",
+      "rss": null,
+      "categories": [
+        "photography"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "british-journal-of-photography",
+      "name": "British Journal of Photography",
+      "url": "https://www.1854.photography/",
+      "rss": null,
+      "categories": [
+        "photography"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "foam-magazine",
+      "name": "Foam Magazine",
+      "url": "https://www.foam.org/",
+      "rss": null,
+      "categories": [
+        "photography"
+      ],
+      "region": "Netherlands",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "lensculture",
+      "name": "LensCulture",
+      "url": "https://www.lensculture.com/",
+      "rss": null,
+      "categories": [
+        "photography"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "world-photography-organisation",
+      "name": "World Photography Organisation",
+      "url": "https://www.worldphoto.org/",
+      "rss": null,
+      "categories": [
+        "photography"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "petapixel",
+      "name": "PetaPixel",
+      "url": "https://petapixel.com/",
+      "rss": "https://petapixel.com/feed/",
+      "categories": [
+        "photography"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "the-photographers-gallery",
+      "name": "The Photographers' Gallery",
+      "url": "https://thephotographersgallery.org.uk/",
+      "rss": null,
+      "categories": [
+        "photography"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "dazed",
+      "name": "Dazed",
+      "url": "https://www.dazeddigital.com/",
+      "rss": null,
+      "categories": [
+        "fashion"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "032c",
+      "name": "032c",
+      "url": "https://032c.com/",
+      "rss": null,
+      "categories": [
+        "fashion"
+      ],
+      "region": "Germany",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "hypebeast",
+      "name": "Hypebeast",
+      "url": "https://hypebeast.com/",
+      "rss": "https://hypebeast.com/feed",
+      "categories": [
+        "fashion"
+      ],
+      "region": "Hong Kong",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "highsnobiety",
+      "name": "Highsnobiety",
+      "url": "https://www.highsnobiety.com/",
+      "rss": null,
+      "categories": [
+        "fashion"
+      ],
+      "region": "Germany",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "the-face",
+      "name": "The Face",
+      "url": "https://theface.com/",
+      "rss": null,
+      "categories": [
+        "fashion"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "i-d",
+      "name": "i-D",
+      "url": "https://i-d.co/",
+      "rss": null,
+      "categories": [
+        "fashion"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "document-journal",
+      "name": "Document Journal",
+      "url": "https://www.documentjournal.com/",
+      "rss": null,
+      "categories": [
+        "fashion"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "showstudio",
+      "name": "SHOWstudio",
+      "url": "https://www.showstudio.com/",
+      "rss": null,
+      "categories": [
+        "fashion"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "sneaker-freaker",
+      "name": "Sneaker Freaker",
+      "url": "https://www.sneakerfreaker.com/",
+      "rss": null,
+      "categories": [
+        "fashion"
+      ],
+      "region": "Australia",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "another-magazine",
+      "name": "AnOther Magazine",
+      "url": "https://www.anothermag.com/",
+      "rss": null,
+      "categories": [
+        "fashion"
+      ],
+      "region": "UK",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "core77",
+      "name": "Core77",
+      "url": "https://www.core77.com/",
+      "rss": "https://feeds.feedburner.com/core77/blog",
+      "categories": [
+        "technology"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "url": "https://www.theverge.com/",
+      "rss": null,
+      "categories": [
+        "technology"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "ieee-spectrum",
+      "name": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/",
+      "rss": null,
+      "categories": [
+        "technology"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "hackaday",
+      "name": "Hackaday",
+      "url": "https://hackaday.com/",
+      "rss": "https://hackaday.com/blog/feed/",
+      "categories": [
+        "technology"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "low-tech-magazine",
+      "name": "Low-tech Magazine",
+      "url": "https://solar.lowtechmagazine.com/",
+      "rss": "https://solar.lowtechmagazine.com/feeds/all-en.atom.xml",
+      "categories": [
+        "technology"
+      ],
+      "region": "Europe",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "make",
+      "name": "Make:",
+      "url": "https://makezine.com/",
+      "rss": "https://makezine.com/feed/",
+      "categories": [
+        "technology"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "create-digital-music",
+      "name": "Create Digital Music",
+      "url": "https://cdm.link/",
+      "rss": "https://cdm.link/feed/",
+      "categories": [
+        "technology"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "synthtopia",
+      "name": "Synthtopia",
+      "url": "https://www.synthtopia.com/",
+      "rss": "https://www.synthtopia.com/feed/",
+      "categories": [
+        "technology"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "juxtapoz",
+      "name": "Juxtapoz",
+      "url": "https://www.juxtapoz.com/",
+      "rss": "https://www.juxtapoz.com/rss",
+      "categories": [
+        "street_art"
+      ],
+      "region": "North America",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "street-art-news",
+      "name": "Street Art News",
+      "url": "https://streetartnews.net/",
+      "rss": "https://streetartnews.net/feed",
+      "categories": [
+        "street_art"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "widewalls",
+      "name": "Widewalls",
+      "url": "https://www.widewalls.ch/",
+      "rss": null,
+      "categories": [
+        "street_art"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "graffiti-art-magazine",
+      "name": "Graffiti Art Magazine",
+      "url": "https://www.graffitiartmagazine.com/",
+      "rss": null,
+      "categories": [
+        "street_art"
+      ],
+      "region": "Europe",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "skateism",
+      "name": "Skateism",
+      "url": "https://www.skateism.com/",
+      "rss": null,
+      "categories": [
+        "street_culture"
+      ],
+      "region": "Global",
+      "language": "en",
+      "priority": "B",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "rest-of-world",
+      "name": "Rest of World",
+      "url": "https://restofworld.org/",
+      "rss": "https://restofworld.org/feed/",
+      "categories": [
+        "technology"
+      ],
+      "region": "Global South",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "rss",
+      "active": true
+    },
+    {
+      "id": "m-magazine",
+      "name": "M+ Magazine",
+      "url": "https://www.mplus.org.hk/en/magazine/",
+      "rss": null,
+      "categories": [
+        "art"
+      ],
+      "region": "Hong Kong",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    },
+    {
+      "id": "artasiapacific",
+      "name": "ArtAsiaPacific",
+      "url": "https://artasiapacific.com/",
+      "rss": null,
+      "categories": [
+        "art"
+      ],
+      "region": "Asia-Pacific",
+      "language": "en",
+      "priority": "A",
+      "monitoring": "site_review",
+      "active": true
+    }
+  ]
+}
