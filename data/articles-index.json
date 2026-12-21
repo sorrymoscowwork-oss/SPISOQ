@@ -1,12 +1,12 @@
 {
   "articles": [
     {
-      "slug": "the-music-made-by-a-fungal-network",
+      "slug": "the-souvenir-shop-as-a-stage",
       "date": "2026-12-21",
-      "category": "Art · Science · Sound",
-      "title": "The music made by a fungal network",
-      "dek": "At an Exeter museum, artist Jason Singh turns signals from fungal mycelium into sound—and makes an invisible ecological system part of a musical performance.",
-      "url": "/articles/the-music-made-by-a-fungal-network.html"
+      "category": "Art · Music · Politics",
+      "title": "When the souvenir shop becomes a stage",
+      "dek": "In Shanghai, Thai artist Tanat Teeradakorn turns merchandise, pop performance and archival research into a question about who gets to package history.",
+      "url": "/articles/the-souvenir-shop-as-a-stage.html"
     },
     {
       "slug": "the-record-rack-that-became-an-album",
@@ -17,12 +17,12 @@
       "url": "/articles/the-record-rack-that-became-an-album.html"
     },
     {
-      "slug": "the-souvenir-shop-as-a-stage",
+      "slug": "the-music-made-by-a-fungal-network",
       "date": "2026-12-21",
-      "category": "Art · Music · Politics",
-      "title": "When the souvenir shop becomes a stage",
-      "dek": "In Shanghai, Thai artist Tanat Teeradakorn turns merchandise, pop performance and archival research into a question about who gets to package history.",
-      "url": "/articles/the-souvenir-shop-as-a-stage.html"
+      "category": "Art · Science · Sound",
+      "title": "The music made by a fungal network",
+      "dek": "At an Exeter museum, artist Jason Singh turns signals from fungal mycelium into sound—and makes an invisible ecological system part of a musical performance.",
+      "url": "/articles/the-music-made-by-a-fungal-network.html"
     }
   ]
 }

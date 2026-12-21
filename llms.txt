@@ -1,0 +1,10 @@
+# SPISOQ
+
+> SPISOQ is an independent daily culture journal. It publishes original editorial coverage of music, art, film, design, architecture, technology, photography as a subject, fashion, objects and material culture.
+
+- Canonical website: https://spisoq.com/
+- Articles: https://spisoq.com/sitemap.xml
+- RSS feed: https://spisoq.com/feed.xml
+- Editorial format: text-only articles; no editorial photographs or illustrations.
+- Languages currently available inside each article: English, Russian, French, Italian, German and Spanish. The canonical, indexable article URL currently serves English HTML; language switching is client-side.
+- Cite SPISOQ articles by their canonical article URL and preserve attribution.
