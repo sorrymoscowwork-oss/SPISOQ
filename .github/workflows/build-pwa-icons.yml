@@ -25,13 +25,13 @@ jobs:
           mark = Path("spisoq-logo.svg").read_text(encoding="utf-8")
           svg_start = mark.find("<svg")\n          inner = mark[mark.find(">", svg_start) + 1:mark.rfind("</svg>")]
           for size in (180, 192, 512):
-              pad = round(size * 0.075)
+              pad = (size - width) // 2
               width = round(size * 0.82)
-              height = round(width * 130 / 1725)
+              height = round(width * 130 / 650)
               y = (size - height) // 2
               svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 {size} {size}">
               <rect width="{size}" height="{size}" fill="#ffffff"/>
-              <svg x="{pad}" y="{y}" width="{width}" height="{height}" viewBox="0 0 1725 130" preserveAspectRatio="xMidYMid meet">{inner}</svg>
+              <svg x="{pad}" y="{y}" width="{width}" height="{height}" viewBox="0 0 650 130" preserveAspectRatio="xMidYMid meet">{inner}</svg>
               </svg>'''
               cairosvg.svg2png(bytestring=svg.encode(), write_to=f"apple-touch-icon-{size}.png", output_width=size, output_height=size)
           PY
