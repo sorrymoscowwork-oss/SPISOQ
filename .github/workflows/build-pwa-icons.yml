@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'spisoq-mark.svg'
+      - 'spisoq-logo.svg'
       - '.github/workflows/build-pwa-icons.yml'
 
 permissions:
@@ -22,16 +22,16 @@ jobs:
           from pathlib import Path
           import cairosvg
 
-          mark = Path("spisoq-mark.svg").read_text(encoding="utf-8")
+          mark = Path("spisoq-logo.svg").read_text(encoding="utf-8")
           inner = mark[mark.find(">") + 1:mark.rfind("</svg>")]
           for size in (180, 192, 512):
               pad = round(size * 0.075)
-              width = size - pad * 2
-              height = round(width * 405 / 1200)
+              width = round(size * 0.82)
+              height = round(width * 130 / 1725)
               y = (size - height) // 2
               svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 {size} {size}">
               <rect width="{size}" height="{size}" rx="{round(size * 0.22)}" fill="#ffffff"/>
-              <svg x="{pad}" y="{y}" width="{width}" height="{height}" viewBox="0 0 1200 405" preserveAspectRatio="xMidYMid meet">{inner}</svg>
+              <svg x="{pad}" y="{y}" width="{width}" height="{height}" viewBox="0 0 1725 130" preserveAspectRatio="xMidYMid meet">{inner}</svg>
               </svg>'''
               cairosvg.svg2png(bytestring=svg.encode(), write_to=f"apple-touch-icon-{size}.png", output_width=size, output_height=size)
           PY
