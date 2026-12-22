@@ -10,8 +10,8 @@
   };
 
   addHeadLink("manifest", "/manifest.webmanifest");
-  addHeadLink("apple-touch-icon", "/spisoq-app-icon-180-v6.png", { sizes: "180x180" });
-  addHeadLink("icon", "/spisoq-app-icon-192-v6.png", { type: "image/png", sizes: "192x192" });
+  addHeadLink("apple-touch-icon", "/spisoq-app-icon-180-v7.png", { sizes: "180x180" });
+  addHeadLink("icon", "/spisoq-app-icon-192-v7.png", { type: "image/png", sizes: "192x192" });
 
   if (!document.querySelector('meta[name="apple-mobile-web-app-capable"]')) {
     const capable = document.createElement("meta");
