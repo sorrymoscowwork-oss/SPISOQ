@@ -51,4 +51,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add spisoq-app-icon-180-v6.png spisoq-app-icon-192-v6.png spisoq-app-icon-512-v6.png
           git commit -m "Generate precisely centered SPISOQ app icons"
+          git pull --rebase origin main
           git push
