@@ -45,3 +45,11 @@ a{color:inherit}
   .article-wrap h1{font-size:43px}
   .article-dek{font-size:20px}
 }
+
+/* App launch splash: white canvas, original SPISOQ vector revealed from blur. */
+#spisoq-launch-splash{display:none}
+html.spisoq-app-mode #spisoq-launch-splash{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#fff;pointer-events:none;animation:spisoq-splash-out .45s ease 2.05s forwards}
+#spisoq-launch-splash img{display:block;width:min(100vw,760px);height:auto;max-height:100svh;object-fit:contain;animation:spisoq-logo-reveal 1.55s cubic-bezier(.2,.7,.2,1) both}
+@keyframes spisoq-logo-reveal{0%{opacity:0;filter:blur(24px);transform:scale(1.035)}55%{opacity:1;filter:blur(5px)}100%{opacity:1;filter:blur(0);transform:scale(1)}}
+@keyframes spisoq-splash-out{to{opacity:0;visibility:hidden}}
+@media(prefers-reduced-motion:reduce){html.spisoq-app-mode #spisoq-launch-splash,html.spisoq-app-mode #spisoq-launch-splash img{animation:none}html.spisoq-app-mode #spisoq-launch-splash{display:none}}
