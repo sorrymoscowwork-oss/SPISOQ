@@ -23,7 +23,7 @@ jobs:
           import cairosvg
 
           mark = Path("spisoq-logo.svg").read_text(encoding="utf-8")
-          inner = mark[mark.find(">") + 1:mark.rfind("</svg>")]
+          svg_start = mark.find("<svg")\n          inner = mark[mark.find(">", svg_start) + 1:mark.rfind("</svg>")]
           for size in (180, 192, 512):
               pad = round(size * 0.075)
               width = round(size * 0.82)
