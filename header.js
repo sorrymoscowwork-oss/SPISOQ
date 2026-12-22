@@ -10,7 +10,7 @@
   };
 
   addHeadLink("manifest", "/manifest.webmanifest");
-  addHeadLink("apple-touch-icon", "/pwa-icon.svg");
+  addHeadLink("apple-touch-icon", "/pwa-icon-192.svg");
   addHeadLink("icon", "/pwa-icon.svg", { type: "image/svg+xml" });
 
   if (!document.querySelector('meta[name="apple-mobile-web-app-capable"]')) {
