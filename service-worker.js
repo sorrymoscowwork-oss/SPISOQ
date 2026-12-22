@@ -1,4 +1,4 @@
-const CACHE_NAME = "spisoq-shell-v5";
+const CACHE_NAME = "spisoq-shell-v6";
 const OFFLINE_URL = "/offline.html";
 const APP_SHELL = [
   "/",
@@ -9,9 +9,9 @@ const APP_SHELL = [
   "/pwa-icon.svg",
   "/pwa-icon-192.svg",
   "/pwa-icon-512.svg",
-  "/spisoq-app-icon-180-v5.png",
-  "/spisoq-app-icon-192-v5.png",
-  "/spisoq-app-icon-512-v5.png",
+  "/spisoq-app-icon-180-v6.png",
+  "/spisoq-app-icon-192-v6.png",
+  "/spisoq-app-icon-512-v6.png",
   "/manifest.webmanifest"
 ];
 
