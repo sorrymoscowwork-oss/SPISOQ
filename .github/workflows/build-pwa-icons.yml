@@ -2,6 +2,10 @@ name: Build SPISOQ app icons
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'spisoq-mark.svg'
+      - '.github/workflows/build-pwa-icons.yml'
 
 permissions:
   contents: write
