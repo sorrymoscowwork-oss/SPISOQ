@@ -30,7 +30,7 @@ jobs:
               height = round(width * 130 / 1725)
               y = (size - height) // 2
               svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 {size} {size}">
-              <rect width="{size}" height="{size}" rx="{round(size * 0.22)}" fill="#ffffff"/>
+              <rect width="{size}" height="{size}" fill="#ffffff"/>
               <svg x="{pad}" y="{y}" width="{width}" height="{height}" viewBox="0 0 1725 130" preserveAspectRatio="xMidYMid meet">{inner}</svg>
               </svg>'''
               cairosvg.svg2png(bytestring=svg.encode(), write_to=f"apple-touch-icon-{size}.png", output_width=size, output_height=size)
