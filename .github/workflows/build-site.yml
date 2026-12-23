@@ -7,6 +7,9 @@ on:
       - 'scripts/build_site.py'
       - 'index.html'
       - 'style.css'
+      - 'header.js'
+      - 'service-worker.js'
+      - '.github/workflows/build-site.yml'
   workflow_dispatch:
 permissions:
   contents: write
