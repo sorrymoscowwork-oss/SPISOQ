@@ -4,7 +4,7 @@ const APP_SHELL = [
   "/",
   "/offline.html",
   "/style.css?v=seo-20261221",
-  "/header.js?v=pwa-20261222",
+  "/header.js?v=pwa-update-20261223",
   "/header.html",
   "/pwa-icon.svg",
   "/pwa-icon-192.svg",
