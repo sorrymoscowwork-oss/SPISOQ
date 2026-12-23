@@ -34,8 +34,15 @@
 
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", () => {
-      navigator.serviceWorker.register("/service-worker.js", { scope: "/" })
-        .catch(error => console.error("SPISOQ service worker registration failed.", error));
+      navigator.serviceWorker.register("/service-worker.js", {
+        scope: "/",
+        updateViaCache: "none"
+      }).then(registration => {
+        // Ask iOS PWA to check the worker script on every app launch.
+        return registration.update().catch(error => {
+          console.warn("SPISOQ service worker update check failed.", error);
+        });
+      }).catch(error => console.error("SPISOQ service worker registration failed.", error));
     }, { once: true });
   }
 
