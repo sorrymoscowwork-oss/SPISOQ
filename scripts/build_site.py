@@ -9,6 +9,57 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://spisoq.com'
 LANGS = ['en', 'ru', 'fr', 'it', 'de', 'es']
 articles = []
+EXPECTED_LANGS = {'en', 'ru', 'fr', 'it', 'de', 'es'}
+
+# Fail the build early if an editorial JSON file is malformed or incomplete.
+def validate_content():
+    seen_slugs = set()
+    for path in sorted((ROOT / 'data/articles').glob('*.json')):
+        try:
+            data = json.loads(path.read_text(encoding='utf-8'))
+        except Exception as exc:
+            raise SystemExit(f"Invalid JSON in {path.relative_to(ROOT)}: {exc}")
+        required = {'slug', 'date', 'source_url', 'translations'}
+        missing = required - data.keys()
+        if missing:
+            raise SystemExit(f"{path.name}: missing required fields: {', '.join(sorted(missing))}")
+        slug = data['slug']
+        if not isinstance(slug, str) or not slug or not all(ch.islower() or ch.isdigit() or ch == '-' for ch in slug) or slug.startswith('-') or slug.endswith('-') or '--' in slug:
+            raise SystemExit(f"{path.name}: slug must be lowercase words separated by single hyphens")
+        if path.stem != slug:
+            raise SystemExit(f"{path.name}: filename must match slug '{slug}'")
+        if slug in seen_slugs:
+            raise SystemExit(f"Duplicate article slug: {slug}")
+        seen_slugs.add(slug)
+        try:
+            datetime.strptime(data['date'], '%Y-%m-%d')
+        except (TypeError, ValueError):
+            raise SystemExit(f"{path.name}: date must use YYYY-MM-DD")
+        if not isinstance(data['source_url'], str) or not data['source_url'].startswith(('https://', 'http://')):
+            raise SystemExit(f"{path.name}: source_url must be an HTTP(S) URL")
+        translations = data['translations']
+        if not isinstance(translations, dict) or set(translations) != EXPECTED_LANGS:
+            raise SystemExit(f"{path.name}: translations must contain exactly EN, RU, FR, IT, DE and ES")
+        paragraph_counts = set()
+        for lang in sorted(EXPECTED_LANGS):
+            item = translations[lang]
+            if not isinstance(item, dict) or not all(isinstance(item.get(key), str) and item[key].strip() for key in ('title', 'dek')):
+                raise SystemExit(f"{path.name}: {lang} title and dek must be non-empty strings")
+            body = item.get('body')
+            if not isinstance(body, list) or not body or not all(isinstance(p, str) and p.strip() for p in body):
+                raise SystemExit(f"{path.name}: {lang} body must be a non-empty array of paragraphs")
+            paragraph_counts.add(len(body))
+        if len(paragraph_counts) != 1:
+            raise SystemExit(f"{path.name}: all six translations must have the same paragraph count")
+        sources = data.get('additional_sources', [])
+        if not isinstance(sources, list):
+            raise SystemExit(f"{path.name}: additional_sources must be an array")
+        for source in sources:
+            if not isinstance(source, dict) or not isinstance(source.get('name'), str) or not source['name'].strip() or not isinstance(source.get('url'), str) or not source['url'].startswith(('https://', 'http://')):
+                raise SystemExit(f"{path.name}: each additional source needs a name and HTTP(S) URL")
+    print(f"Validated {len(seen_slugs)} editorial JSON files and all six language versions.")
+
+validate_content()
 
 for path in sorted((ROOT / 'data/articles').glob('*.json')):
     data = json.loads(path.read_text(encoding='utf-8'))
@@ -74,7 +125,7 @@ html.spisoq-app-mode #spisoq-launch-splash{{position:fixed;inset:0;z-index:21474
 @keyframes spisoq-logo-reveal{{0%{{opacity:0;filter:blur(24px);transform:scale(1.035)}}55%{{opacity:1;filter:blur(5px)}}100%{{opacity:1;filter:blur(0);transform:scale(1)}}}}
 @keyframes spisoq-splash-out{{to{{opacity:0;visibility:hidden}}}}
 @media(prefers-reduced-motion:reduce){{html.spisoq-app-mode #spisoq-launch-splash,html.spisoq-app-mode #spisoq-launch-splash img{{animation:none}}html.spisoq-app-mode #spisoq-launch-splash{{display:none}}}}
-</style><script>try{{if(window.matchMedia('(display-mode: standalone)').matches||window.matchMedia('(display-mode: fullscreen)').matches||navigator.standalone===true){{document.documentElement.classList.add('spisoq-app-mode')}}}}catch(e){{}}</script><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/spisoq-app-icon-180-v8.png"><link rel="icon" type="image/png" sizes="192x192" href="/spisoq-app-icon-192-v8.png"><meta name="apple-mobile-web-app-title" content="SPISOQ"><meta name="apple-mobile-web-app-capable" content="yes"><title>SPISOQ — Independent Culture, Closely Observed</title><meta name="description" content="An independent daily culture journal covering music, art, film, design, technology and material culture. Closely observed, internationally minded."><meta name="robots" content="index,follow,max-image-preview:none"><link rel="canonical" href="{BASE}/"><meta property="og:type" content="website"><meta property="og:site_name" content="SPISOQ"><meta property="og:title" content="SPISOQ — Independent Culture, Closely Observed"><meta property="og:description" content="An independent daily culture journal covering music, art, film, design, technology and material culture."><meta property="og:url" content="{BASE}/"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="SPISOQ — Independent Culture"><meta name="twitter:description" content="Independent culture, closely observed."><link rel="alternate" type="application/rss+xml" title="SPISOQ — Latest stories" href="{BASE}/feed.xml"><link rel="stylesheet" href="/style.css?v=seo-20261221"><script type="application/ld+json">{json.dumps(item_list, ensure_ascii=False, separators=(',', ':'))}</script></head><body><div id="spisoq-launch-splash" aria-hidden="true"><img src="/spisoq-launch-logo.svg" alt=""></div><div id="site-header"></div><script src="/header.js?v=pwa-icons-v7-20261222" defer></script><main class="home-wrap"><div class="section-kicker">Independent culture · Daily edition</div><div id="lead">{lead_html}</div><section id="archive" class="archive" aria-label="Latest stories">{archive_html}</section></main><footer class="site-footer">SPISOQ · Independent culture, closely observed.</footer></body></html>'''
+</style><script>try{{if(window.matchMedia('(display-mode: standalone)').matches||window.matchMedia('(display-mode: fullscreen)').matches||navigator.standalone===true){{document.documentElement.classList.add('spisoq-app-mode')}}}}catch(e){{}}</script><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/spisoq-app-icon-180-v8.png"><link rel="icon" type="image/png" sizes="192x192" href="/spisoq-app-icon-192-v8.png"><meta name="apple-mobile-web-app-title" content="SPISOQ"><meta name="apple-mobile-web-app-capable" content="yes"><title>SPISOQ — Independent Culture, Closely Observed</title><meta name="description" content="An independent daily culture journal covering music, art, film, design, technology and material culture. Closely observed, internationally minded."><meta name="robots" content="index,follow,max-image-preview:none"><link rel="canonical" href="{BASE}/"><meta property="og:type" content="website"><meta property="og:site_name" content="SPISOQ"><meta property="og:title" content="SPISOQ — Independent Culture, Closely Observed"><meta property="og:description" content="An independent daily culture journal covering music, art, film, design, technology and material culture."><meta property="og:url" content="{BASE}/"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="SPISOQ — Independent Culture"><meta name="twitter:description" content="Independent culture, closely observed."><link rel="alternate" type="application/rss+xml" title="SPISOQ — Latest stories" href="{BASE}/feed.xml"><link rel="stylesheet" href="/style.css?v=seo-20261221"><script type="application/ld+json">{json.dumps(item_list, ensure_ascii=False, separators=(',', ':'))}</script></head><body><div id="spisoq-launch-splash" aria-hidden="true"><img src="/spisoq-launch-logo.svg" alt=""></div><div id="site-header"></div><script src="/header.js?v=pwa-update-20261223" defer></script><main class="home-wrap"><div class="section-kicker">Independent culture · Daily edition</div><div id="lead">{lead_html}</div><section id="archive" class="archive" aria-label="Latest stories">{archive_html}</section></main><footer class="site-footer">SPISOQ · Independent culture, closely observed.</footer></body></html>'''
 (ROOT / 'index.html').write_text(home, encoding='utf-8')
 
 # XML sitemap with canonical, public HTML pages only.
