@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "slug": "listening-as-a-living-archive",
+      "date": "2026-12-23",
+      "category": "Sound Art · Archives · Technology",
+      "title": "Listening as a living archive",
+      "dek": "At Seoul’s Buk-Seoul Museum of Art, Sound Always Alive brings more than 110 works into a meeting between experimental music, oral history and the social practice of listening.",
+      "url": "/articles/listening-as-a-living-archive.html"
+    },
+    {
       "slug": "when-a-garment-becomes-a-digital-archive",
       "date": "2026-12-22",
       "category": "Fashion · Technology · Archives",
