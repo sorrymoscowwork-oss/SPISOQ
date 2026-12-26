@@ -28,3 +28,16 @@ The discovery script can be forced during local testing with `FORCE_DISCOVERY=tr
 ## Format policy
 
 SPISOQ is a text-only publication. Do not add photographs, illustrations, thumbnails, image embeds, image backgrounds or other editorial imagery. The SPISOQ wordmark is the only graphic brand asset. On the homepage, the full lead story card and each archive card are clickable and open the corresponding article.
+
+
+## Mandatory topic rotation (56 distinct editorial lanes)
+
+- Read `data/editorial-policy.json` and its `topic_rotation` taxonomy before selecting a story. The taxonomy contains 56 distinct primary topics across SPISOQ's editorial scope.
+- Review at least the last 30 published editions and classify each by its real dominant subject. Keep a rolling topic ledger in the run notes.
+- Every article must have exactly **one** primary topic. In the current article JSON schema, put that single topic in `category`; never concatenate broad tags such as `Music · Technology · Archives`.
+- Never repeat the same primary topic on consecutive days or the same broad subject family on consecutive days. Do not repeat an exact primary topic within 30 days. Avoid repeating a broad family for at least 3 editions and aim for 5 days between family repeats.
+- Treat related themes as one family for rotation (for example music/sound/audio; film/cinema/moving image; fashion/streetwear/textiles; technology/AI/computing; museums/exhibitions/archives/heritage). Do not evade rotation by changing a label while retaining the same central subject.
+- Cross-cutting words such as archives, technology, culture, memory, platforms and sound are not default primary topics. Classify by what the story is fundamentally about, not by a secondary method, context or keyword.
+- If the first candidate repeats a recent family, continue research across other topics, regions, specialist sources and institutions until a strong alternative is found. Daily publication remains mandatory; do not fill the slot with weak or fabricated content.
+- The 56 topics are a coverage map, not a quota that justifies weak stories. Over a rolling 56-day period, seek broad coverage where genuinely newsworthy and verifiable stories exist.
+- Before committing, check the proposed primary topic and family against recent editions. If it violates rotation, reject the candidate and select another story.
