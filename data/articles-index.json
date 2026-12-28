@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "slug": "the-future-as-a-research-material",
+      "date": "2026-12-28",
+      "category": "Contemporary art practice",
+      "title": "The future as a research material",
+      "dek": "At Platform Dalí in Barcelona, Suzanne Treister brings four long-running projects together to examine how scientific histories become cultural imagination—and how every vision of progress carries its own contradictions.",
+      "url": "/articles/the-future-as-a-research-material.html"
+    },
+    {
       "slug": "the-hospital-that-is-opening-in-chapters",
       "date": "2026-12-27",
       "category": "Architecture and built environments",
