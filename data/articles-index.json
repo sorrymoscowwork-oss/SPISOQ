@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "slug": "designing-after-the-object",
+      "date": "2026-12-30",
+      "category": "Industrial and product design",
+      "title": "Designing after the object",
+      "dek": "Tokyo Midtown Design Hub’s exhibition follows fifteen initiatives that change the form, material or format of things while asking what a design is meant to carry forward.",
+      "url": "/articles/designing-after-the-object.html"
+    },
+    {
       "slug": "the-portrait-that-keeps-a-second-author",
       "date": "2026-12-29",
       "category": "Photography as an art practice",
