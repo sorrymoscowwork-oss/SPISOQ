@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "slug": "the-book-that-rebuilds-an-artists-record",
+      "date": "2026-12-31",
+      "category": "Independent publishing and literature",
+      "title": "The book that rebuilds an artist’s record",
+      "dek": "A new 494-page monograph on Pakistani artist and feminist activist Lala Rukh uses personal archives, critical essays and visual material to connect a studio practice with the political work around it.",
+      "url": "/articles/the-book-that-rebuilds-an-artists-record.html"
+    },
+    {
       "slug": "designing-after-the-object",
       "date": "2026-12-30",
       "category": "Industrial and product design",
