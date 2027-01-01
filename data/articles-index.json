@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "slug": "the-films-that-return-with-their-history-intact",
+      "date": "2027-01-01",
+      "category": "Film restoration and preservation",
+      "title": "The films that return with their history intact",
+      "dek": "MoMA’s 23rd To Save and Project festival brings restorations from fifteen countries together, treating film preservation as a global practice of recovery rather than a nostalgic look back.",
+      "url": "/articles/the-films-that-return-with-their-history-intact.html"
+    },
+    {
       "slug": "the-book-that-rebuilds-an-artists-record",
       "date": "2026-12-31",
       "category": "Independent publishing and literature",
