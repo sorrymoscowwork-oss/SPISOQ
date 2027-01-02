@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "slug": "when-art-becomes-a-sensing-system",
+      "date": "2027-01-02",
+      "category": "Contemporary art practice",
+      "title": "When art becomes a sensing system",
+      "dek": "At Beijing’s CAFA Art Museum, Intelligent Sensibility brings forty works into a conversation between digital systems and human perception, asking what artists can do with technologies that increasingly shape how the world is seen.",
+      "url": "/articles/when-art-becomes-a-sensing-system.html"
+    },
+    {
       "slug": "the-films-that-return-with-their-history-intact",
       "date": "2027-01-01",
       "category": "Film restoration and preservation",
